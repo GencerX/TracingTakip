@@ -4,12 +4,11 @@
 
 <PageTitle>Hareketler · Tracing Takip</PageTitle>
 
-<section class="kart">
+<section class="kart kart-hareket">
     <h1>Hareketler</h1>
-    <p class="not">Şirket kullanıcısı, Yukleyici değeri kendi Title değerine eşit olan satırları görür. Yönetici bütün şirketleri görür.</p>
-    @if (!string.IsNullOrEmpty(_mesaj))
+    @if (_hata && !string.IsNullOrEmpty(_mesaj))
     {
-        <div class="@(_hata ? "hata" : "bilgi")" role="alert">@_mesaj</div>
+        <div class="hata" role="alert">@_mesaj</div>
     }
 </section>
 
