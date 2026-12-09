@@ -4,7 +4,7 @@
 
 - **Domain** — şema, satır ve oturum. Ayrı DTO yok; ekran tablonun kolonlarını gösterir.
 - **Infrastructure** — `Microsoft.Data.SqlClient` ile doğrudan SQL. Depo (repository) katmanı yok. Giriş `WHERE customercode = @kod` ve şifrenin tablodaki değeriyle birebir karşılaştırılmasıdır.
-- **UI** — Blazor. Syncfusion paket referansları duruyor. Lisanssız ızgara tıklamayı kestiği için ekran düz HTML tablo ve girdi kullanıyor.
+- **UI** — Blazor. Hareketler ve kullanıcılar Syncfusion ızgarasındadır. Kolon genişliği `Tracing_History` ve `Tracing_Customer_Info` alanına göredir: kısa kodlar dar, ad, yer ve durum daha geniştir. Izgara kendi içinde dikey ve yatay kayar; satır yüksekliği metinle büyür.
 
 Bağlantı dizesi depoya yazılmaz. Şunlardan biri yeter; `UI/connection.local.txt` varsa o kullanılır:
 

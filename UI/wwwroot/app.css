@@ -228,8 +228,23 @@ a { color: var(--blue); }
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: 12px;
-  overflow-x: auto;
+  overflow: hidden;
   font-size: 13px;
+}
+
+.izgara .e-grid.e-wrap .e-row,
+.izgara .e-grid.e-wrap .e-rowcell,
+.izgara .e-grid.e-wrap .e-headercell {
+  height: auto !important;
+}
+
+.izgara .e-grid.e-wrap .e-rowcell,
+.izgara .e-grid.e-wrap .e-headercelldiv {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.35;
+  text-overflow: unset;
 }
 
 .e-grid,

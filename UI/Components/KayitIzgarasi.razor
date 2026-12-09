@@ -7,13 +7,15 @@
     }
     else
     {
-        <SfGrid @key="_anahtar" TValue="ExpandoObject" DataSource="@_kayitlar" AllowPaging="true" AllowSorting="true" AllowFiltering="true" Toolbar="@_araclar" Width="100%">
+        <SfGrid @key="_anahtar" TValue="ExpandoObject" DataSource="@_kayitlar" AllowPaging="true" AllowSorting="true" AllowFiltering="true" AllowTextWrap="true" AutoFit="true" Toolbar="@_araclar" Width="100%" Height="480">
+            <GridTextWrapSettings WrapMode="WrapMode.Both" />
             <GridFilterSettings Type="FilterType.FilterBar" />
             <GridPageSettings PageSize="20" PageSizes="@(new int[] { 10, 20, 50 })" />
             <GridColumns>
                 @foreach (var kolon in Kolonlar)
                 {
-                    <GridColumn Field="@kolon.Kolon" HeaderText="@kolon.Kolon" ClipMode="ClipMode.EllipsisWithTooltip" />
+                    var genislik = KolonOlcusu.Genislik(kolon);
+                    <GridColumn Field="@kolon.Kolon" HeaderText="@kolon.Kolon" Width="@genislik" MinWidth="@genislik" MaxWidth="@genislik" />
                 }
             </GridColumns>
             <GridTemplates>
