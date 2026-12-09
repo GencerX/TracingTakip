@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+    <UserSecretsId>tracing-takip-ui</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+    <ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+  </ItemGroup>
+
+  <!-- Syncfusion 35.2.17. No license key is stored. The trial dialog can appear. -->
+  <ItemGroup>
+    <PackageReference Include="Syncfusion.Blazor.Grid" Version="35.2.17" />
+    <PackageReference Include="Syncfusion.Blazor.Inputs" Version="35.2.17" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="connection.local.txt" />
+    <None Remove="connection.local.txt" />
+  </ItemGroup>
+
+</Project>

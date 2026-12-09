@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="UI/UI.csproj" DefaultStartup="true" Id="2740b270-b766-4fb1-b6b1-80e736235d6f" />
+    <Project Path="Infrastructure/Infrastructure.csproj" Id="7801dad8-ef24-4153-8d61-957824f88110" />
+    <Project Path="Domain/Domain.csproj" Id="32c94f58-9ee1-4bb6-918a-abde5e38192c" />
+  </Folder>
+</Solution>

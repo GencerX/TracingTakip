@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="xml:space" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Grid_Add" xml:space="preserve"><value>Ekle</value></data>
+  <data name="Grid_AddCurrentSelection" xml:space="preserve"><value>Geçerli seçimi süzgece ekle</value></data>
+  <data name="Grid_AddFormTitle" xml:space="preserve"><value>Yeni kayıt</value></data>
+  <data name="Grid_AdvancedFilter" xml:space="preserve"><value>Gelişmiş süzgeç</value></data>
+  <data name="Grid_AND" xml:space="preserve"><value>VE</value></data>
+  <data name="Grid_Apply" xml:space="preserve"><value>Uygula</value></data>
+  <data name="Grid_Ascending" xml:space="preserve"><value>Artan</value></data>
+  <data name="Grid_AutoFit" xml:space="preserve"><value>Bu sütunu sığdır</value></data>
+  <data name="Grid_AutoFitAll" xml:space="preserve"><value>Tüm sütunları sığdır</value></data>
+  <data name="Grid_Back" xml:space="preserve"><value>Geri</value></data>
+  <data name="Grid_BatchSaveConfirm" xml:space="preserve"><value>Değişiklikler kaydedilsin mi?</value></data>
+  <data name="Grid_BatchSaveLostChanges" xml:space="preserve"><value>Kaydedilmemiş değişiklikler silinecek. Devam edilsin mi?</value></data>
+  <data name="Grid_Between" xml:space="preserve"><value>Arasında</value></data>
+  <data name="Grid_Blanks" xml:space="preserve"><value>Boşlar</value></data>
+  <data name="Grid_Cancel" xml:space="preserve"><value>Vazgeç</value></data>
+  <data name="Grid_CancelButton" xml:space="preserve"><value>Vazgeç</value></data>
+  <data name="Grid_CancelEdit" xml:space="preserve"><value>Değişiklikler iptal edilsin mi?</value></data>
+  <data name="Grid_ChooseColumns" xml:space="preserve"><value>Sütun seç</value></data>
+  <data name="Grid_ChooseDate" xml:space="preserve"><value>Tarih seçin</value></data>
+  <data name="Grid_ChooseTime" xml:space="preserve"><value>Saat seçin</value></data>
+  <data name="Grid_ClearButton" xml:space="preserve"><value>Temizle</value></data>
+  <data name="Grid_ClearFilter" xml:space="preserve"><value>Süzgeci temizle</value></data>
+  <data name="Grid_Close" xml:space="preserve"><value>kapat</value></data>
+  <data name="Grid_Columnchooser" xml:space="preserve"><value>Sütunlar</value></data>
+  <data name="Grid_ColumnHeaderARIA" xml:space="preserve"><value>Sütun başlığı</value></data>
+  <data name="Grid_ColumnHeaderUndefinedARIA" xml:space="preserve"><value>sütun başlığı tanımsız</value></data>
+  <data name="Grid_ColumnMenu" xml:space="preserve"><value>Sütun menüsü</value></data>
+  <data name="Grid_ColumnMenuDescription" xml:space="preserve"><value>Sütun menüsü için Alt ve aşağı oka basın</value></data>
+  <data name="Grid_ColumnMenuIconARIA" xml:space="preserve"><value>Sütun menüsü simgesi</value></data>
+  <data name="Grid_ConfirmDelete" xml:space="preserve"><value>Kayıt silinsin mi?</value></data>
+  <data name="Grid_Contains" xml:space="preserve"><value>İçerir</value></data>
+  <data name="Grid_Copy" xml:space="preserve"><value>Kopyala</value></data>
+  <data name="Grid_Csvexport" xml:space="preserve"><value>CSV dışa aktar</value></data>
+  <data name="Grid_CustomFilter" xml:space="preserve"><value>Özel süzgeç</value></data>
+  <data name="Grid_CustomFilterDatePlaceHolder" xml:space="preserve"><value>Tarih seçin</value></data>
+  <data name="Grid_CustomFilterPlaceHolder" xml:space="preserve"><value>Değer girin</value></data>
+  <data name="Grid_DateFilter" xml:space="preserve"><value>Tarih süzgeçleri</value></data>
+  <data name="Grid_DateTimeFilter" xml:space="preserve"><value>Tarih ve saat süzgeçleri</value></data>
+  <data name="Grid_Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="Grid_DeleteOperationAlert" xml:space="preserve"><value>Silmek için kayıt seçilmedi</value></data>
+  <data name="Grid_DeleteRecord" xml:space="preserve"><value>Kaydı sil</value></data>
+  <data name="Grid_Descending" xml:space="preserve"><value>Azalan</value></data>
+  <data name="Grid_DoesNotContain" xml:space="preserve"><value>İçermez</value></data>
+  <data name="Grid_DoesNotEndWith" xml:space="preserve"><value>İle bitmez</value></data>
+  <data name="Grid_DoesNotStartWith" xml:space="preserve"><value>İle başlamaz</value></data>
+  <data name="Grid_Edit" xml:space="preserve"><value>Düzenle</value></data>
+  <data name="Grid_EditFormTitle" xml:space="preserve"><value>Ayrıntı: </value></data>
+  <data name="Grid_EditOperationAlert" xml:space="preserve"><value>Düzenlemek için kayıt seçilmedi</value></data>
+  <data name="Grid_EditRecord" xml:space="preserve"><value>Kaydı düzenle</value></data>
+  <data name="Grid_EmptyDataSourceError" xml:space="preserve"><value>Otomatik sütun için veri kaynağı başlangıçta boş olamaz</value></data>
+  <data name="Grid_EmptyRecord" xml:space="preserve"><value>Gösterilecek kayıt yok</value></data>
+  <data name="Grid_EndsWith" xml:space="preserve"><value>İle biter</value></data>
+  <data name="Grid_EnterValue" xml:space="preserve"><value>Değer girin</value></data>
+  <data name="Grid_Equal" xml:space="preserve"><value>Eşittir</value></data>
+  <data name="Grid_Excelexport" xml:space="preserve"><value>Excel dışa aktar</value></data>
+  <data name="Grid_Export" xml:space="preserve"><value>Dışa aktar</value></data>
+  <data name="Grid_False" xml:space="preserve"><value>yanlış</value></data>
+  <data name="Grid_FilterbarTitle" xml:space="preserve"><value>süzgeç hücresi</value></data>
+  <data name="Grid_FilterButton" xml:space="preserve"><value>Süz</value></data>
+  <data name="Grid_FilterCheckboxARIA" xml:space="preserve"><value>Süzgeç kutusu</value></data>
+  <data name="Grid_FilterDescription" xml:space="preserve"><value>Süzgeç menüsü için Alt ve aşağı oka basın</value></data>
+  <data name="Grid_FilterFalse" xml:space="preserve"><value>Yanlış</value></data>
+  <data name="Grid_FilterMenu" xml:space="preserve"><value>Süz</value></data>
+  <data name="Grid_FilterMenuIconARIA" xml:space="preserve"><value>Süzgeç simgesi</value></data>
+  <data name="Grid_FilterOperator" xml:space="preserve"><value>Süzgeç işleci</value></data>
+  <data name="Grid_FilterTrue" xml:space="preserve"><value>Doğru</value></data>
+  <data name="Grid_FilterValue" xml:space="preserve"><value>Süzgeç değeri</value></data>
+  <data name="Grid_FindHighLightARIA" xml:space="preserve"><value>Bul</value></data>
+  <data name="Grid_FirstPage" xml:space="preserve"><value>İlk sayfa</value></data>
+  <data name="Grid_GreaterThan" xml:space="preserve"><value>Büyüktür</value></data>
+  <data name="Grid_GreaterThanOrEqual" xml:space="preserve"><value>Büyük veya eşittir</value></data>
+  <data name="Grid_Group" xml:space="preserve"><value>Bu sütuna göre grupla</value></data>
+  <data name="Grid_GroupButtonARIA" xml:space="preserve"><value>Grup düğmesi</value></data>
+  <data name="Grid_GroupCaption" xml:space="preserve"><value>grup başlığı hücresi</value></data>
+  <data name="Grid_GroupDescription" xml:space="preserve"><value>Gruplamak için Ctrl ve boşluk</value></data>
+  <data name="Grid_GroupDisable" xml:space="preserve"><value>Bu sütun gruplanamaz</value></data>
+  <data name="Grid_GroupDropArea" xml:space="preserve"><value>Gruplamak için sütun başlığını buraya sürükleyin</value></data>
+  <data name="Grid_GroupedSortIcon" xml:space="preserve"><value>gruplanmış sütunu sırala</value></data>
+  <data name="Grid_HeaderSelectionCheckBoxARIA" xml:space="preserve"><value>Başlık kutusu</value></data>
+  <data name="Grid_InvalidDateFilter" xml:space="preserve"><value>Geçerli bir tarih girin</value></data>
+  <data name="Grid_InvalidFilterMessage" xml:space="preserve"><value>Süzgeç verisi geçersiz</value></data>
+  <data name="Grid_IsEmpty" xml:space="preserve"><value>Boş</value></data>
+  <data name="Grid_IsNotEmpty" xml:space="preserve"><value>Boş değil</value></data>
+  <data name="Grid_IsNotNull" xml:space="preserve"><value>Boş değil</value></data>
+  <data name="Grid_IsNull" xml:space="preserve"><value>Boş</value></data>
+  <data name="Grid_Item" xml:space="preserve"><value>kayıt</value></data>
+  <data name="Grid_Items" xml:space="preserve"><value>kayıt</value></data>
+  <data name="Grid_LastPage" xml:space="preserve"><value>Son sayfa</value></data>
+  <data name="Grid_LessThan" xml:space="preserve"><value>Küçüktür</value></data>
+  <data name="Grid_LessThanOrEqual" xml:space="preserve"><value>Küçük veya eşittir</value></data>
+  <data name="Grid_Like" xml:space="preserve"><value>Benzer</value></data>
+  <data name="Grid_Match" xml:space="preserve"><value>Eşleş</value></data>
+  <data name="Grid_MatchCase" xml:space="preserve"><value>Büyük/küçük harf</value></data>
+  <data name="Grid_Matchs" xml:space="preserve"><value>Eşleşme yok</value></data>
+  <data name="Grid_NextMatch" xml:space="preserve"><value>Sonraki eşleşme</value></data>
+  <data name="Grid_NextPage" xml:space="preserve"><value>Sonraki sayfa</value></data>
+  <data name="Grid_None" xml:space="preserve"><value>Yok</value></data>
+  <data name="Grid_NoResult" xml:space="preserve"><value>Eşleşme yok</value></data>
+  <data name="Grid_NotEqual" xml:space="preserve"><value>Eşit değildir</value></data>
+  <data name="Grid_NumberFilter" xml:space="preserve"><value>Sayı süzgeçleri</value></data>
+  <data name="Grid_Of" xml:space="preserve"><value>/</value></data>
+  <data name="Grid_OKButton" xml:space="preserve"><value>Tamam</value></data>
+  <data name="Grid_OR" xml:space="preserve"><value>VEYA</value></data>
+  <data name="Grid_Pdfexport" xml:space="preserve"><value>PDF dışa aktar</value></data>
+  <data name="Grid_PreviousMatch" xml:space="preserve"><value>Önceki eşleşme</value></data>
+  <data name="Grid_PreviousPage" xml:space="preserve"><value>Önceki sayfa</value></data>
+  <data name="Grid_Print" xml:space="preserve"><value>Yazdır</value></data>
+  <data name="Grid_Redo" xml:space="preserve"><value>Yinele</value></data>
+  <data name="Grid_RowSelectionCheckBoxARIA" xml:space="preserve"><value>Satır kutusu</value></data>
+  <data name="Grid_Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="Grid_SaveButton" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="Grid_Search" xml:space="preserve"><value>Ara</value></data>
+  <data name="Grid_SearchColumns" xml:space="preserve"><value>sütunlarda ara</value></data>
+  <data name="Grid_SelectAll" xml:space="preserve"><value>Tümünü seç</value></data>
+  <data name="Grid_SelectRowARIA" xml:space="preserve"><value>Satır seç</value></data>
+  <data name="Grid_ShowRowsWhere" xml:space="preserve"><value>Satırları göster:</value></data>
+  <data name="Grid_Sort" xml:space="preserve"><value>Sırala</value></data>
+  <data name="Grid_SortAscending" xml:space="preserve"><value>Artan sırala</value></data>
+  <data name="Grid_SortDescending" xml:space="preserve"><value>Azalan sırala</value></data>
+  <data name="Grid_SortDescription" xml:space="preserve"><value>Sıralamak için Enter</value></data>
+  <data name="Grid_SortedAscending" xml:space="preserve"><value>Artan sıralı</value></data>
+  <data name="Grid_SortedDescending" xml:space="preserve"><value>Azalan sıralı</value></data>
+  <data name="Grid_StartsWith" xml:space="preserve"><value>İle başlar</value></data>
+  <data name="Grid_TemplateColumnARIA" xml:space="preserve"><value>şablon hücresi</value></data>
+  <data name="Grid_TextFilter" xml:space="preserve"><value>Metin süzgeçleri</value></data>
+  <data name="Grid_TimeFilter" xml:space="preserve"><value>Saat süzgeçleri</value></data>
+  <data name="Grid_True" xml:space="preserve"><value>doğru</value></data>
+  <data name="Grid_Undo" xml:space="preserve"><value>Geri al</value></data>
+  <data name="Grid_Ungroup" xml:space="preserve"><value>Bu sütunun grubunu kaldır</value></data>
+  <data name="Grid_UnGroupButton" xml:space="preserve"><value>Grubu kaldırmak için tıklayın</value></data>
+  <data name="Grid_UnGroupButtonARIA" xml:space="preserve"><value>Grup kaldırma düğmesi</value></data>
+  <data name="Grid_Update" xml:space="preserve"><value>Güncelle</value></data>
+  <data name="Grid_Wordexport" xml:space="preserve"><value>Word dışa aktar</value></data>
+  <data name="Pager_All" xml:space="preserve"><value>Tümü</value></data>
+  <data name="Pager_Container" xml:space="preserve"><value>Sayfalama</value></data>
+  <data name="Pager_CurrentPageInfo" xml:space="preserve"><value>{0} / {1} sayfa</value></data>
+  <data name="Pager_ExternalMessage" xml:space="preserve"><value>Sayfalama iletisi</value></data>
+  <data name="Pager_FirstPageTooltip" xml:space="preserve"><value>İlk sayfa</value></data>
+  <data name="Pager_GotoPageARIA" xml:space="preserve"><value>Sayfaya git</value></data>
+  <data name="Pager_Items" xml:space="preserve"><value>kayıt</value></data>
+  <data name="Pager_LastPageTooltip" xml:space="preserve"><value>Son sayfa</value></data>
+  <data name="Pager_NextPagerTooltip" xml:space="preserve"><value>Sonraki sayfalar</value></data>
+  <data name="Pager_NextPageTooltip" xml:space="preserve"><value>Sonraki sayfa</value></data>
+  <data name="Pager_Of" xml:space="preserve"><value>/</value></data>
+  <data name="Pager_Page" xml:space="preserve"><value>Sayfa</value></data>
+  <data name="Pager_PagerAllDropDown" xml:space="preserve"><value>Kayıt</value></data>
+  <data name="Pager_PagerDropDown" xml:space="preserve"><value>Sayfa başına</value></data>
+  <data name="Pager_PagerDropDownARIA" xml:space="preserve"><value>Sayfa boyutu</value></data>
+  <data name="Pager_Pages" xml:space="preserve"><value>Sayfalar</value></data>
+  <data name="Pager_PreviousPagerTooltip" xml:space="preserve"><value>Önceki sayfalar</value></data>
+  <data name="Pager_PreviousPageTooltip" xml:space="preserve"><value>Önceki sayfa</value></data>
+  <data name="Pager_ShowPages" xml:space="preserve"><value>sayfa</value></data>
+  <data name="Pager_TotalItemsInfo" xml:space="preserve"><value>({0} kayıt)</value></data>
+</root>

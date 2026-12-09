@@ -1,0 +1,41 @@
+﻿@inherits LayoutComponentBase
+@inject Oturum Oturum
+@inject NavigationManager Gezgin
+
+<header class="ust">
+    <a class="marka" href="/">
+        <strong>TALOS</strong>
+        <span>Tracing Takip</span>
+    </a>
+    <nav class="menu">
+        <NavLink href="/" Match="NavLinkMatch.All">Giriş</NavLink>
+        <NavLink href="hareketler">Hareketler</NavLink>
+        @if (Oturum.Aktif is { Yonetici: true })
+        {
+            <NavLink href="kullanicilar">Kullanıcılar</NavLink>
+        }
+        @if (Oturum.Acik)
+        {
+            <span class="kim">@Oturum.Aktif!.Baslik</span>
+            <button type="button" class="menu-cikis" @onclick="Cikis">Çıkış</button>
+        }
+    </nav>
+</header>
+
+<main class="sayfa">
+    @Body
+</main>
+
+@code {
+    private void Cikis()
+    {
+        Oturum.Aktif = null;
+        Gezgin.NavigateTo("/");
+    }
+}
+
+<div id="blazor-error-ui" data-nosnippet>
+    Beklenmeyen bir hata oluştu.
+    <a href="" class="reload">Yenile</a>
+    <span class="dismiss">✕</span>
+</div>

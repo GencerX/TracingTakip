@@ -1,0 +1,54 @@
+@using System.Dynamic
+
+<div class="izgara">
+    @if (Kolonlar.Count == 0)
+    {
+        <p class="bos-kayit">@BosIleti</p>
+    }
+    else
+    {
+        <SfGrid @key="_anahtar" TValue="ExpandoObject" DataSource="@_kayitlar" AllowPaging="true" AllowSorting="true" AllowFiltering="true" Toolbar="@_araclar" Width="100%">
+            <GridFilterSettings Type="FilterType.FilterBar" />
+            <GridPageSettings PageSize="20" PageSizes="@(new int[] { 10, 20, 50 })" />
+            <GridColumns>
+                @foreach (var kolon in Kolonlar)
+                {
+                    <GridColumn Field="@kolon.Kolon" HeaderText="@kolon.Kolon" ClipMode="ClipMode.EllipsisWithTooltip" />
+                }
+            </GridColumns>
+            <GridTemplates>
+                <EmptyRecordTemplate>
+                    <span>@BosIleti</span>
+                </EmptyRecordTemplate>
+            </GridTemplates>
+        </SfGrid>
+    }
+</div>
+
+@code {
+    private static readonly List<string> _araclar = ["Search"];
+    private string _anahtar = "";
+    private List<ExpandoObject> _kayitlar = [];
+
+    [Parameter] public string Baslik { get; set; } = "Kayıt";
+    [Parameter] public string BosIleti { get; set; } = "Gösterilecek kayıt yok.";
+    [Parameter] public IReadOnlyList<SemaKolonu> Kolonlar { get; set; } = [];
+    [Parameter] public IReadOnlyList<TabloSatiri> Satirlar { get; set; } = [];
+
+    protected override void OnParametersSet()
+    {
+        _anahtar = string.Join("|", Kolonlar.Select(k => k.Kolon));
+        _kayitlar = new List<ExpandoObject>(Satirlar.Count);
+        foreach (var satir in Satirlar)
+        {
+            var hedef = new ExpandoObject();
+            var sozluk = (IDictionary<string, object?>)hedef;
+            foreach (var kolon in Kolonlar)
+            {
+                satir.Degerler.TryGetValue(kolon.Kolon, out var deger);
+                sozluk[kolon.Kolon] = deger ?? "";
+            }
+            _kayitlar.Add(hedef);
+        }
+    }
+}

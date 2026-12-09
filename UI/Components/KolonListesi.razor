@@ -1,0 +1,28 @@
+@if (Kolonlar is { Count: > 0 })
+{
+    <section class="kart kolonlar">
+        <h2>Okunan kolonlar</h2>
+        <p class="not">Yönetici ayrımı ve şirket bağı bu listeden belli değilse ekran kayıt yazmaz ve satır süzmez.</p>
+        <ul>
+            @foreach (var kolon in Kolonlar)
+            {
+                <li>
+                    <code>@kolon.Sema.@kolon.Tablo.@kolon.Kolon</code>
+                    @kolon.VeriTipi@(kolon.Uzunluk is int uzunluk ? $"({uzunluk})" : "")
+                    @if (kolon.Anahtar)
+                    {
+                        <span> · anahtar</span>
+                    }
+                    @if (kolon.BosBirakilir)
+                    {
+                        <span> · boş olabilir</span>
+                    }
+                </li>
+            }
+        </ul>
+    </section>
+}
+
+@code {
+    [Parameter] public IReadOnlyList<SemaKolonu> Kolonlar { get; set; } = [];
+}

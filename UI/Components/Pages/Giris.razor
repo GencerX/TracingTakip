@@ -1,0 +1,53 @@
+@page "/"
+@page "/giris"
+@inject Veritabani Veritabani
+@inject Oturum Oturum
+@inject NavigationManager Gezgin
+
+<PageTitle>Giriş · Tracing Takip</PageTitle>
+
+<div class="giris-sarmal">
+    <section class="kart">
+        <h1>Giriş</h1>
+
+        @if (!string.IsNullOrEmpty(_mesaj))
+        {
+            <div class="@(_hata ? "hata" : "bilgi")" role="alert">@_mesaj</div>
+        }
+
+        <form @onsubmit="Gonder" @onsubmit:preventDefault>
+            <div class="alan">
+                <label for="musteri">Müşteri kodu</label>
+                <input id="musteri" class="girdi" @bind="_musteriKodu" autocomplete="username" />
+            </div>
+            <div class="alan">
+                <label for="sifre">Şifre</label>
+                <input id="sifre" class="girdi" type="password" @bind="_sifre" autocomplete="current-password" />
+            </div>
+            <button class="btn" type="submit" disabled="@_mesgul">Giriş yap</button>
+        </form>
+    </section>
+</div>
+
+@code {
+    private string _musteriKodu = "";
+    private string _sifre = "";
+    private string _mesaj = "";
+    private bool _hata;
+    private bool _mesgul;
+
+    private async Task Gonder()
+    {
+        _mesgul = true;
+        var sonuc = await Task.Run(() => Veritabani.GirisYap(_musteriKodu, _sifre));
+        _mesaj = sonuc.Mesaj;
+        _hata = !sonuc.Tamam;
+        _sifre = "";
+        if (sonuc.Oturum is not null)
+        {
+            Oturum.Aktif = sonuc.Oturum;
+            Gezgin.NavigateTo("/hareketler");
+        }
+        _mesgul = false;
+    }
+}

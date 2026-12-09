@@ -1,0 +1,89 @@
+@page "/kullanicilar"
+@inject Veritabani Veritabani
+@inject Oturum Oturum
+
+<PageTitle>Kullanıcılar · Tracing Takip</PageTitle>
+
+<section class="kart">
+    <h1>Kullanıcılar</h1>
+    <p class="not">Yalnızca yönetici kullanıcı oluşturur, şifreyi belirler ve pasif işaretler. Şirket kullanıcısı bu ekranı kullanamaz.</p>
+
+    @if (!string.IsNullOrEmpty(_mesaj))
+    {
+        <div class="@(_hata ? "hata" : "bilgi")" role="alert">@_mesaj</div>
+    }
+
+    @if (Oturum.Aktif is { Yonetici: true })
+    {
+        <form @onsubmit="Kaydet" @onsubmit:preventDefault>
+            <div class="alan">
+                <label for="yeni-musteri">Müşteri kodu</label>
+                <input id="yeni-musteri" class="girdi" @bind="_musteriKodu" placeholder="customercode" autocomplete="username" />
+            </div>
+            <div class="alan">
+                <label for="yeni-sifre">Şifre</label>
+                <input id="yeni-sifre" class="girdi" type="password" @bind="_sifre" placeholder="Şifre" autocomplete="new-password" />
+            </div>
+            <label class="pasif">
+                <input type="checkbox" @bind="_pasif" />
+                <span>Pasif</span>
+            </label>
+            <button class="btn" type="submit" disabled="@_mesgul">Kaydet</button>
+        </form>
+    }
+</section>
+
+<KayitIzgarasi Baslik="Kullanıcı" BosIleti="@_izgaraIletisi" Kolonlar="_kolonlar" Satirlar="_satirlar" />
+
+@code {
+    private string _musteriKodu = "";
+    private string _sifre = "";
+    private bool _pasif;
+    private string _mesaj = "";
+    private string _izgaraIletisi = "Kullanıcı listesi bekleniyor.";
+    private bool _hata = true;
+    private bool _mesgul;
+    private IReadOnlyList<SemaKolonu> _kolonlar = [];
+    private IReadOnlyList<TabloSatiri> _satirlar = [];
+
+    protected override async Task OnInitializedAsync() => await Yukle();
+
+    private async Task Yukle()
+    {
+        if (Oturum.Aktif is not { Yonetici: true })
+        {
+            _mesaj = Oturum.Acik
+                ? "Şirket kullanıcısı kullanıcı yönetemez."
+                : "Önce yönetici olarak giriş yapın.";
+            _hata = true;
+            _izgaraIletisi = _mesaj;
+            return;
+        }
+
+        _mesgul = true;
+        var sonuc = await Task.Run(() => Veritabani.KullanicilariGetir(Oturum.Aktif));
+        Goster(sonuc);
+        _mesgul = false;
+    }
+
+    private async Task Kaydet()
+    {
+        if (Oturum.Aktif is not { Yonetici: true })
+            return;
+
+        _mesgul = true;
+        var sonuc = await Task.Run(() => Veritabani.KullaniciKaydet(Oturum.Aktif, _musteriKodu, _sifre, _pasif));
+        Goster(sonuc);
+        _sifre = "";
+        _mesgul = false;
+    }
+
+    private void Goster(IslemSonucu sonuc)
+    {
+        _mesaj = sonuc.Mesaj;
+        _hata = !sonuc.Tamam;
+        _kolonlar = sonuc.Kolonlar;
+        _satirlar = sonuc.Satirlar ?? [];
+        _izgaraIletisi = _satirlar.Count == 0 ? sonuc.Mesaj : "Kayıt yok.";
+    }
+}

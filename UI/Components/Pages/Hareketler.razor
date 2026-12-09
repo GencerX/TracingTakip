@@ -1,0 +1,44 @@
+@page "/hareketler"
+@inject Veritabani Veritabani
+@inject Oturum Oturum
+
+<PageTitle>Hareketler · Tracing Takip</PageTitle>
+
+<section class="kart">
+    <h1>Hareketler</h1>
+    <p class="not">Şirket kullanıcısı, Yukleyici değeri kendi Title değerine eşit olan satırları görür. Yönetici bütün şirketleri görür.</p>
+    @if (!string.IsNullOrEmpty(_mesaj))
+    {
+        <div class="@(_hata ? "hata" : "bilgi")" role="alert">@_mesaj</div>
+    }
+</section>
+
+<KayitIzgarasi Baslik="Hareket" BosIleti="@_izgaraIletisi" Kolonlar="_kolonlar" Satirlar="_satirlar" />
+
+@code {
+    private string _mesaj = "";
+    private string _izgaraIletisi = "Hareketler bekleniyor.";
+    private bool _hata = true;
+    private IReadOnlyList<SemaKolonu> _kolonlar = [];
+    private IReadOnlyList<TabloSatiri> _satirlar = [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!Oturum.Acik)
+        {
+            _mesaj = "Önce müşteri kodu ile giriş yapın.";
+            _hata = true;
+            _izgaraIletisi = _mesaj;
+            return;
+        }
+
+        var sonuc = await Task.Run(() => Veritabani.HareketleriGetir(Oturum.Aktif));
+        _mesaj = sonuc.Mesaj;
+        _hata = !sonuc.Tamam;
+        _kolonlar = sonuc.Kolonlar;
+        _satirlar = sonuc.Satirlar ?? [];
+        _izgaraIletisi = _satirlar.Count == 0 ? "Bu müşteri kodu için hareket yok." : "";
+        if (!sonuc.Tamam)
+            _izgaraIletisi = sonuc.Mesaj;
+    }
+}
