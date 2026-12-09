@@ -50,7 +50,7 @@
   <data name="Grid_ColumnMenuDescription" xml:space="preserve"><value>Sütun menüsü için Alt ve aşağı oka basın</value></data>
   <data name="Grid_ColumnMenuIconARIA" xml:space="preserve"><value>Sütun menüsü simgesi</value></data>
   <data name="Grid_ConfirmDelete" xml:space="preserve"><value>Kayıt silinsin mi?</value></data>
-  <data name="Grid_Contains" xml:space="preserve"><value>İçerir</value></data>
+  <data name="Grid_Contains" xml:space="preserve"><value>İçeren</value></data>
   <data name="Grid_Copy" xml:space="preserve"><value>Kopyala</value></data>
   <data name="Grid_Csvexport" xml:space="preserve"><value>CSV dışa aktar</value></data>
   <data name="Grid_CustomFilter" xml:space="preserve"><value>Özel süzgeç</value></data>

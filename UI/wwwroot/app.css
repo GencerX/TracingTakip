@@ -269,6 +269,7 @@ a { color: var(--blue); }
 
 .izgara .e-grid .e-toolbar,
 .izgara .e-grid .e-gridheader,
+.izgara .e-grid .e-groupdroparea,
 .izgara .e-grid .e-pager {
   flex-shrink: 0;
 }
