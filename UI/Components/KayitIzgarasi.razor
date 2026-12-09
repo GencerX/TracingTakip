@@ -7,7 +7,7 @@
     }
     else
     {
-        <SfGrid @key="_anahtar" TValue="ExpandoObject" DataSource="@_kayitlar" AllowPaging="true" AllowSorting="true" AllowFiltering="true" AllowTextWrap="true" AutoFit="true" Toolbar="@_araclar" Width="100%" Height="480">
+        <SfGrid @key="_anahtar" TValue="ExpandoObject" DataSource="@_kayitlar" AllowPaging="true" AllowSorting="true" AllowFiltering="true" AllowTextWrap="true" AutoFit="true" Toolbar="@_araclar" Width="100%">
             <GridTextWrapSettings WrapMode="WrapMode.Both" />
             <GridFilterSettings Type="FilterType.FilterBar" />
             <GridPageSettings PageSize="20" PageSizes="@(new int[] { 10, 20, 50 })" />
